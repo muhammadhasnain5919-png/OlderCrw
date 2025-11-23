@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>PlayZone — Free Browser Games</title>
+<link rel="icon" href="/mnt/data/7e734bae-4b75-4616-9f97-4702d1c57ff6.png" />
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="container" role="main">
+    <aside class="sidenav" aria-label="Sidebar">
+      <div class="brand">PZ</div>
+      <div class="icon active" title="Home">🏠</div>
+      <div class="icon" title="Discover">✨</div>
+      <div class="icon" title="Hot">🔥</div>
+      <div class="icon" title="Multiplayer">👥</div>
+      <div class="icon" title="Create">🛠️</div>
+      <div style="flex:1"></div>
+      <div class="icon" title="Profile">⚪</div>
+    </aside>
+
+    <main class="content">
+      <div class="topbar">
+        <div class="search" role="search" aria-label="Search games">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21 21l-4.35-4.35" stroke="#7f8ea3" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="11" cy="11" r="6.2" stroke="#7f8ea3" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <input placeholder="Search 4000+ games" />
+        </div>
+        <div class="top-actions">
+          <div class="badge">4000+ Games</div>
+          <div class="small-muted">No install · Play on any device</div>
+          <button class="hero-play" id="loginBtn">Log in</button>
+        </div>
+      </div>
+
+      <section class="hero">
+        <div class="hero-left">
+          <span class="hero-tag">Welcome to PlayZone</span>
+          <div class="hero-title">Play thousands of free browser games — instant & on any device</div>
+          <div class="hero-sub">Discover trending titles, curated picks, and new releases. Built to look great on phones, tablets and desktops.</div>
+
+          <div class="hero-grid" aria-hidden="false">
+            <div class="small-card">
+              <img src="https://imgs.crazygames.com/bloxdhop-io_16x9/20250829023851/bloxdhop-io_16x9-cover?metadata=none&quality=85&width=196&dpr=1" alt="game" />
+              <div class="meta">
+                <div class="name">bloxd.io</div>
+                <div class="cat">Top pick · Multiplayer</div>
+              </div>
+            </div>
+
+            <div class="small-card">
+              <img src="https://imgs.crazygames.com/frontwars-io_16x9/20251027025421/frontwars-io_16x9-cover?metadata=none&quality=85&width=196&dpr=1" alt="game2" />
+              <div class="meta">
+                <div class="name">FrontWars</div>
+                <div class="cat">Action · Strategy</div>
+              </div>
+            </div>
+
+            <div class="small-card">
+              <img src="https://imgs.crazygames.com/cozy-golf_16x9/20251010072038/cozy-golf_16x9-cover?metadata=none&quality=85&width=196&dpr=1" alt="game3" />
+              <div class="meta">
+                <div class="name">Cozy Golf</div>
+                <div class="cat">Sports · Chill</div>
+              </div>
+            </div>
+
+            <div class="small-card">
+              <img src="https://imgs.crazygames.com/racing-limits_16x9/20250711091800/racing-limits_16x9-cover?metadata=none&quality=85&width=196&dpr=1" alt="game4" />
+              <div class="meta">
+                <div class="name">Racing Limit</div>
+                <div class="cat">Driving · 3D</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-right" role="img" aria-label="Featured banner">
+          <div class="hero-overlay">
+            <div>
+              <div class="badge">Top Picks</div>
+              <div style="margin-top:10px;font-weight:800;font-size:18px">Featured: bloxd.io</div>
+            </div>
+            <div class="hero-stats">Play · 1.2M</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="strip">
+          <h3>Featured Games</h3>
+          <div class="small-muted">Curated for you · Updated daily</div>
+        </div>
+
+        <div class="card-grid" style="margin-top:12px;">
+          <article class="game" tabindex="0">
+            <img class="thumb" src="https://imgs.crazygames.com/blocky-cars-car-battle_16x9/20251029092031/blocky-cars-car-battle_16x9-cover?metadata=none&quality=85&width=196&dpr=1" alt="blocky cars" />
+            <div class="game-body">
+              <div class="title">Blocky Cars</div>
+              <div class="meta"><span class="small-muted">Driving</span><span class="small-muted">1.3M plays</span></div>
+            </div>
+          </article>
+
+          <article class="game" tabindex="0">
+            <img class="thumb" src="https://imgs.crazygames.com/wool-mania---sort-puzzle-3d_16x9/20251020090554/wool-mania---sort-puzzle-3d_16x9-cover?metadata=none&quality=85&width=196&dpr=1" alt="wool mania" />
+            <div class="game-body">
+              <div class="title">Wool Mania</div>
+              <div class="meta"><span class="small-muted">Puzzle</span><span class="small-muted">920k</span></div>
+            </div>
+          </article>
+
+          <article class="game" tabindex="0">
+            <img class="thumb" src="https://imgs.crazygames.com/imagine-island_16x9/20251121082554/imagine-island_16x9-cover?metadata=none&quality=85&width=196&dpr=1" alt="imagine island" />
+            <div class="game-body">
+              <div class="title">Imagine Island</div>
+              <div class="meta"><span class="small-muted">Social</span><span class="small-muted">670k</span></div>
+            </div>
+          </article>
+
+          <article class="game" tabindex="0">
+            <img class="thumb" src="https://imgs.crazygames.com/cozy-golf_16x9/20251010072038/cozy-golf_16x9-cover?metadata=none&quality=85&width=196&dpr=1" alt="cozy golf" />
+            <div class="game-body">
+              <div class="title">Cozy Golf</div>
+              <div class="meta"><span class="small-muted">Sports</span><span class="small-muted">520k</span></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" style="display:flex;gap:14px;flex-direction:column">
+        <div style="display:flex;justify-content:space-between;align-items:center">
+          <h3>Trending Now</h3>
+          <div class="small-muted">See all</div>
+        </div>
+
+        <div class="card-grid" style="margin-top:10px;">
+          <article class="game"><img class="thumb" src="https://imgs.crazygames.com/splotch_16x9/20251021084308/splotch_16x9-cover?metadata=none&quality=85&width=196&dpr=1" alt="" /><div class="game-body"><div class="title">Splotch!</div><div class="meta"><span class="small-muted">Arcade</span><span class="small-muted">400k</span></div></div></article>
+
+          <article class="game"><img class="thumb" src="https://imgs.crazygames.com/99-nights-online_16x9/20251020092228/99-nights-online_16x9-cover?metadata=none&quality=85&width=196&dpr=1" alt="" /><div class="game-body"><div class="title">99 Nights Online</div><div class="meta"><span class="small-muted">RPG</span><span class="small-muted">360k</span></div></div></article>
+
+          <article class="game"><img class="thumb" src="https://imgs.crazygames.com/steal-brainrot-online_16x9/20251117095739/steal-brainrot-online_16x9-cover?metadata=none&quality=85&width=196&dpr=1" alt="" /><div class="game-body"><div class="title">Brainrot Online</div><div class="meta"><span class="small-muted">Strategy</span><span class="small-muted">320k</span></div></div></article>
+
+          <article class="game"><img class="thumb" src="https://imgs.crazygames.com/racing-limits_16x9/20250711091800/racing-limits_16x9-cover?metadata=none&quality=85&width=196&dpr=1" alt="" /><div class="game-body"><div class="title">Racing Limits</div><div class="meta"><span class="small-muted">Racing</span><span class="small-muted">300k</span></div></div></article>
+        </div>
+      </section>
+
+      <div style="height:6px"></div>
+    </main>
+  </div>
+
+</body>
+</html>
